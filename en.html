@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Rubik:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="a11y.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +37,7 @@
   <a class="btn small" href="https://github.com/NN-Sites/EditOn/releases/latest/download/EditOn-Setup.exe">Download</a>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero">
     <p class="kicker">New · for Windows</p>
     <h1><bdi dir="ltr">EditOn 1.19.0</bdi></h1>
@@ -161,6 +162,32 @@
 <footer>
   <img src="assets/editon-logo-for-dark.svg" alt="EditOn" width="110" height="28">
   <p>EditOn 1.19.0 · for Windows · <a href="https://github.com/NN-Sites/EditOn/releases">All versions</a></p>
+  <button class="flink" type="button" data-st>Accessibility statement</button>
 </footer>
+
+<button class="ab" type="button" popovertarget="am" aria-expanded="false" aria-label="Accessibility menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2.3" fill="currentColor"/><path d="M4 8.5l8 1.5 8-1.5M12 10v4.5M12 14.5L8.5 21M12 14.5l3.5 6.5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div id="am" popover role="dialog" aria-labelledby="amh">
+  <h2 id="amh">Accessibility</h2>
+  <div class="sz"><span id="szl" role="status">Text size: <b dir="ltr">100%</b></span><div><button type="button" id="sm" aria-label="Smaller text">A−</button><button type="button" id="sp" aria-label="Larger text">A+</button></div></div>
+  <button class="o" type="button" data-c="hc" aria-pressed="false">High contrast<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="still" aria-pressed="false">Stop animations<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="rd" aria-pressed="false">Readable font and spacing<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="lnk" aria-pressed="false">Highlight links<i aria-hidden="true"></i></button>
+  <div class="f"><button type="button" id="ar">Reset</button><button type="button" data-st>Accessibility statement</button></div>
+</div>
+
+<dialog id="st" aria-labelledby="sth">
+  <h2 id="sth" tabindex="-1" autofocus>Accessibility statement</h2>
+  <p>We want everyone to be able to use the EditOn site. We built it with the WCAG 2.0 guidelines at level AA in mind, which the Israeli standard 5568 is based on.</p>
+  <h3>What we did</h3>
+  <ul><li>Every link and button can be reached and used from the keyboard, and a link at the top of the page skips straight to the content.</li><li>The structure, headings and image descriptions are marked up for screen readers.</li><li>The accessibility menu changes text size, contrast, font and spacing, highlights links and stops animations. Your choices are saved in your browser.</li><li>The site respects the "reduce motion" setting of your device.</li></ul>
+  <h3>What hasn't been checked yet</h3>
+  <p>We checked the site ourselves, without an outside accessibility auditor. This statement covers the site, not the EditOn app itself.</p>
+  <h3>Found a problem?</h3>
+  <p>Email us at <a href="mailto:noamn1047@gmail.com"><bdi dir="ltr">noamn1047@gmail.com</bdi></a>, and say which page it was, what you tried to do and which browser or screen reader you use.</p>
+  <h3>Last updated</h3>
+  <p>December 22, 2026</p>
+  <button type="button" id="stx">Close</button>
+</dialog>
 </body>
 </html>

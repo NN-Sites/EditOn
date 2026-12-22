@@ -21,6 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Rubik:wght@700;900&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="a11y.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -36,7 +37,7 @@
   <a class="btn small" href="https://github.com/NN-Sites/EditOn/releases/latest/download/EditOn-Setup.exe">הורדה</a>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="hero">
     <p class="kicker">חדש · ל-Windows</p>
     <h1><bdi dir="ltr">EditOn 1.19.0</bdi></h1>
@@ -161,6 +162,32 @@
 <footer>
   <img src="assets/editon-logo-for-dark.svg" alt="EditOn" width="110" height="28">
   <p>EditOn 1.19.0 · ל-Windows · <a href="https://github.com/NN-Sites/EditOn/releases">כל הגרסאות</a></p>
+  <button class="flink" type="button" data-st>הצהרת נגישות</button>
 </footer>
+
+<button class="ab" type="button" popovertarget="am" aria-expanded="false" aria-label="תפריט נגישות"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2.3" fill="currentColor"/><path d="M4 8.5l8 1.5 8-1.5M12 10v4.5M12 14.5L8.5 21M12 14.5l3.5 6.5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div id="am" popover role="dialog" aria-labelledby="amh">
+  <h2 id="amh">נגישות</h2>
+  <div class="sz"><span id="szl" role="status">גודל טקסט: <b dir="ltr">100%</b></span><div><button type="button" id="sm" aria-label="הקטנת הטקסט">א−</button><button type="button" id="sp" aria-label="הגדלת הטקסט">א+</button></div></div>
+  <button class="o" type="button" data-c="hc" aria-pressed="false">ניגודיות גבוהה<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="still" aria-pressed="false">עצירת אנימציות<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="rd" aria-pressed="false">פונט קריא וריווח<i aria-hidden="true"></i></button>
+  <button class="o" type="button" data-c="lnk" aria-pressed="false">הדגשת קישורים<i aria-hidden="true"></i></button>
+  <div class="f"><button type="button" id="ar">איפוס</button><button type="button" data-st>הצהרת נגישות</button></div>
+</div>
+
+<dialog id="st" aria-labelledby="sth">
+  <h2 id="sth" tabindex="-1" autofocus>הצהרת נגישות</h2>
+  <p>אנחנו רוצים שכל אחת ואחד יוכלו להשתמש באתר של EditOn. בבנייה שלו נעזרנו בהנחיות WCAG 2.0 ברמה AA, שעליהן מבוסס התקן הישראלי 5568.</p>
+  <h3>מה נעשה באתר</h3>
+  <ul><li>אפשר להגיע לכל הקישורים והכפתורים ולהפעיל אותם מהמקלדת, וקישור בתחילת העמוד מדלג ישר לתוכן.</li><li>המבנה, הכותרות ותיאורי התמונות מסומנים לקוראי מסך.</li><li>תפריט הנגישות משנה גודל טקסט, ניגודיות, פונט וריווח, מדגיש קישורים ועוצר אנימציות. הבחירות נשמרות בדפדפן שלך.</li><li>האתר מכבד את הגדרת ״צמצום תנועה״ של המכשיר.</li></ul>
+  <h3>מה עוד לא נבדק</h3>
+  <p>את האתר בדקנו בעצמנו, בלי בודק נגישות חיצוני. ההצהרה היא על האתר ולא על תוכנת EditOn עצמה.</p>
+  <h3>מצאתם בעיה?</h3>
+  <p>כתבו לנו למייל <a href="mailto:noamn1047@gmail.com"><bdi dir="ltr">noamn1047@gmail.com</bdi></a>, וציינו באיזה עמוד, מה ניסיתם לעשות ובאיזה דפדפן או קורא מסך.</p>
+  <h3>עדכון אחרון</h3>
+  <p>22 בדצמבר 2026</p>
+  <button type="button" id="stx">סגירה</button>
+</dialog>
 </body>
 </html>
